@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
-import Spinner from "./spinner.jsx";
+import Spinner from "../components/spinner.jsx";
 
 const Home = () => {
   const [books, setBooks] = useState([]);
