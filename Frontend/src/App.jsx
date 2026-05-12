@@ -1,10 +1,9 @@
 import { Routes, Route } from "react-router-dom";
-import HomeBook from "./components/HomeBook.jsx";
-
-const CreateBook = () => <div>Create Book</div>;
-const ShowBook = () => <div>Show Book</div>;
-const EditBook = () => <div>Edit Book</div>;
-const DeleteBook = () => <div>Delete Book</div>;
+import HomeBook from "./Pages/HomeBook.jsx";
+import CreateBook from "./Pages/createBook.jsx";
+import ShowBook from "./Pages/ShowBook.jsx";
+import EditBook from "./Pages/EditBook.jsx";
+import DeleteBook from "./Pages/deleteBook.jsx";
 
 const App = () => {
   return (
@@ -19,4 +18,4 @@ const App = () => {
 };
 
 
-export default App
+export default App;
